@@ -3,7 +3,7 @@ import type { Analysis, Preferences } from '../types';
 
 
 const BASE =
-    import.meta.env.VITE_API_URL || 'https://understandsanything-backend.vercel.app/';
+    import.meta.env.VITE_API_URL || 'https://understandsanything-backend.vercel.app';
 
 
 const guestKey = 'ua_guest_id';
