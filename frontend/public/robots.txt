@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://understand_anything.vercel.app/sitemap.xml
+Sitemap: https://understandsanything.vercel.app/sitemap.xml
