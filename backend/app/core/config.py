@@ -6,7 +6,7 @@ class Settings(BaseSettings):
     app_env: str = "development"
     secret_key: str = "CHANGE-ME-BEFORE-PRODUCTION-USE-A-LONG-RANDOM-SECRET"
     database_url: str = "sqlite:///./understand_anything.db"
-    frontend_url: str = "http://localhost:5173"
+    frontend_url: str = "https://understandsanything.vercel.app"
     cloudflare_account_id: str = ""
     cloudflare_api_token: str = ""
     cloudflare_ai_model: str = "@cf/meta/llama-3.2-11b-vision-instruct"
